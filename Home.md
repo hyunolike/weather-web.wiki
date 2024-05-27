@@ -5,7 +5,7 @@
 날씨기반 스토리를 공유하는 익명 커뮤니티
 - 날씨, 사진, 텍스트, ...(검색, 실시간 인기 검색, 익명 명예전당)
 
-## 개발자
+## 개발자 🧑🏻‍💻
 |FrontEnd|
 |:-:|
 |![](https://avatars.githubusercontent.com/hyunolike?size=100)|

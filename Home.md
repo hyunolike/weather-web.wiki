@@ -8,8 +8,8 @@
     - ex. 블라인드(명함), 에브리타임(학생증)
 
 ## 개발자 🧑🏻‍💻
-|FrontEnd|
-|:-:|
-|![](https://avatars.githubusercontent.com/hyunolike?size=100)|
-|[장현호](https://github.com/hyunolike)|
+|FrontEnd|BackEnd|
+|:-:|:-:|
+|![](https://avatars.githubusercontent.com/hyunolike?size=100)|![](https://avatars.githubusercontent.com/hyunolike?size=100)|
+|[장현호](https://github.com/hyunolike)|[장현호](https://github.com/hyunolike)|
 

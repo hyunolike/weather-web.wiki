@@ -1,3 +1,4 @@
+[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fhyunolike%2Fweather-web%2Fwiki&count_bg=%233DC8BF&title_bg=%23555555&icon=protocols-dot-io.svg&icon_color=%23E7E7E7&title=&edge_flat=true)](https://hits.seeyoufarm.com)
 ## weather-web 🌤️
 날씨, 웹
 

@@ -19,3 +19,8 @@
 |test|테스트 코드, 리펙토링 테스트 코드 추가|
 |chore|빌드 업무 수정, 패키지 매니저 수정|
 |remove|파일을 삭제한 경우|
+
+## commit issue convention
+```
+feat: 커밋 문구 (#12)
+```

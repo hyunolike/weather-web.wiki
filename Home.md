@@ -1,6 +1,7 @@
 [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fhyunolike%2Fweather-web%2Fwiki&count_bg=%233DC8BF&title_bg=%23555555&icon=protocols-dot-io.svg&icon_color=%23E7E7E7&title=&edge_flat=true)](https://hits.seeyoufarm.com)
 ## weather-web 🌤️
 날씨의 속삭임
+[서비스 바로가기](https://weather-web-landing.vercel.app/)
 
 ```
 날씨의 속삭임은 "날씨 변화에 따른 다양한 감정과 상황을 익명으로 소통하며 공감대를 형성할 수 있는 커뮤니티"로서,

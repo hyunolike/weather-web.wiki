@@ -1,7 +1,9 @@
 [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fhyunolike%2Fweather-web%2Fwiki&count_bg=%233DC8BF&title_bg=%23555555&icon=protocols-dot-io.svg&icon_color=%23E7E7E7&title=&edge_flat=true)](https://hits.seeyoufarm.com)
 ## weather-web 🌤️
 날씨의 속삭임
-[서비스 바로가기](https://weather-web-landing.vercel.app/) 
+[서비스 바로가기](https://weather-web-landing.vercel.app/)
+
+![image](https://github.com/hyunolike/weather-web/assets/61215550/34db7e54-3c9a-4ab6-bde4-f7cae6df94ce)
 
 
 |서비스 명|레포지토리|
